@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Interview.Api/Interview.Api.csproj" />
+  <Project Path="Interview.Application/Interview.Application.csproj" />
+  <Project Path="Interview.Domain/Interview.Domain.csproj" />
+  <Project Path="Interview.Infrastructure/Interview.Infrastructure.csproj" />
+</Solution>
